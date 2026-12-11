@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fcomitini99.github.io/foodkey-site/sitemap.xml
