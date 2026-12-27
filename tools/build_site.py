@@ -9,7 +9,7 @@ Set PLAY_LIVE = True once the app is public on Google Play.
 """
 import json, sys, html, os, shutil, datetime
 
-PLAY_LIVE = False
+PLAY_LIVE = True
 PLAY_URL = "https://play.google.com/store/apps/details?id=app.foodkey"
 BASE = "https://fcomitini99.github.io/foodkey-site"
 LANGS = ["en", "fr", "it", "es", "de", "pt", "pl"]
